@@ -11,7 +11,7 @@ export function Hero() {
       </div>
       <div className="container mx-auto px-4 relative text-white">
         <h2 className="text-5xl font-bold mb-4">Lavado de Autos a Domicilio</h2>
-        <p className="text-xl mb-8">El mejor servicio de lavado móvil en la Ruta al Atlántico</p>
+        <p className="text-xl mb-8">El mejor servicio de lavado móvil en la Ciudad de Guatemala</p>
         <a href="#servicios" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full text-lg font-semibold transition-colors">
           Ver Servicios
         </a>

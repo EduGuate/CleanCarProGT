@@ -4,7 +4,7 @@ export const sections: Section[] = [
   {
     id: 'nosotros',
     title: 'Sobre Nosotros',
-    content: 'CleanCarProGT es líder en servicios de lavado móvil en la Ruta al Atlántico. Nos especializamos en brindar servicios profesionales de lavado y detailing a domicilio, cubriendo desde el kilómetro 10 hasta el 24.'
+    content: 'CleanCarProGT ofrece lavado móvil en la Ciudad de Guatemala. Nos especializamos en servicios profesionales de lavado y detailing a domicilio.'
   },
   {
     id: 'cobertura',
